@@ -1,31 +1,56 @@
 **[Home](Home)**
 
-**Getting started**
+**Start**
+
+* [Start here](Start-here)
+* [Concepts and glossary](Concepts-and-glossary)
+* [Tutorial first plan](Tutorial-first-plan)
+* [FAQ](FAQ)
+
+**Understand**
+
+* [Architecture](Architecture)
+* [Interfaces](Interfaces)
+* [Robot mode and recovery](Robot-mode-and-recovery)
+* [Safety](Safety)
+* [Status](Status)
+
+**Plan**
+
+* [Task spec grammar](Task-spec-grammar)
+* [Macros](Macros)
+* [BT node catalog](BT-node-catalog)
+* [Validator rules](Validator-rules)
+* [Behavior trees](Behavior-trees)
+* [LLM and models](LLM-and-models)
+
+**Operate**
 
 * [Operator guide](Operator-guide)
 * [Configuration](Configuration)
-* [Safety](Safety)
-
-**Planning**
-
-* [Behavior trees](Behavior-trees)
-* [Macros](Macros)
-* [Task spec grammar](Task-spec-grammar)
-* [LLM and models](LLM-and-models)
-* [SLM benchmark](SLM-benchmark)
+* [Parameters](Parameters)
+* [Dashboard](Dashboard)
+* [Troubleshooting](Troubleshooting)
 
 **Robot**
 
 * [Perception](Perception)
 * [Navigation](Navigation)
 * [Audio](Audio)
-* [Dashboard](Dashboard)
+* [Writing an extension](Writing-an-extension)
+
+**Models and evaluation**
+
+* [Evaluation](Evaluation)
+* [SLM training](SLM-training)
+* [SLM benchmark](SLM-benchmark)
 
 **Multi-machine**
 
 * [Cluster](Cluster)
 * [Workspaces and security](Workspaces-and-security)
 
-**Project**
+**Reference**
 
-* [Status](Status)
+* [Messages](Messages)
+* [Testing and CI](Testing-and-CI)
